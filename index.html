@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kristopher Gates — AI Engineer & Full-Stack Developer</title>
-    <meta name="description" content="Kristopher Gates: 10x AI Engineer, Full-Stack Developer, and Systems Automation Specialist building agentic workflows with Claude Code, OpenClaw, and Anthropic tools.">
+    <meta name="description" content="Kristopher Gates: full-stack .NET developer building software with Claude Code, including parallel agent workflows with pull-request review and CI.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
@@ -599,8 +599,8 @@
             I build intelligent systems.
         </h1>
         <p class="subtitle">
-            10x AI engineer designing agentic workflows with Claude Code, OpenClaw, and Anthropic tools.
-            Full-stack developer and systems automation specialist turning complex problems into elegant solutions.
+            Full-stack developer with a .NET background.
+            I build with Claude Code, running several agent sessions in parallel and reviewing every change through a pull request.
         </p>
         <div class="cta-row">
             <a href="#contact" class="btn btn-primary">
@@ -626,7 +626,7 @@
                 <h3>AI &amp; Machine Learning</h3>
                 <div class="skill-tags">
                     <span class="skill-tag highlight">Claude Code<span class="tip">Anthropic's AI-powered CLI that turns natural language into autonomous coding sessions, running tools and editing files directly.<a href="https://claude.ai/code" target="_blank">claude.ai/code &rarr;</a></span></span>
-                    <span class="skill-tag highlight">OpenClaw<span class="tip">Open-source framework for building agentic AI systems that chain reasoning, tool use, and multi-step execution.<a href="https://github.com/anthropics/claude-code" target="_blank">github.com/anthropics &rarr;</a></span></span>
+                    <span class="skill-tag">Hermes Agent<span class="tip">A self-hosted, always-on agent I run for personal automation, with Discord integration. Previously ran OpenClaw.</span></span>
                     <span class="skill-tag highlight">Agentic Workflows<span class="tip">Design patterns where AI agents autonomously plan, execute, and iterate on multi-step tasks with real-world tool access.</span></span>
                     <span class="skill-tag highlight">Anthropic API<span class="tip">REST API for accessing Claude models with support for tool use, vision, and extended thinking.<a href="https://docs.anthropic.com" target="_blank">docs.anthropic.com &rarr;</a></span></span>
                     <span class="skill-tag">LLM Fine-Tuning<span class="tip">Adapting pre-trained language models on domain-specific datasets to improve accuracy for specialized tasks.</span></span>
@@ -687,9 +687,10 @@
                 <h3>AI Engineer &amp; Agentic Workflow Designer</h3>
                 <div class="company">Independent</div>
                 <p>
-                    Designing and building agentic AI workflows using Claude Code, OpenClaw, and Anthropic tools.
-                    Developing autonomous agent architectures, MCP integrations, and AI-augmented development pipelines
-                    that multiply engineering output by 10x. Pushing the frontier of human-AI collaboration.
+                    Building side projects with Claude Code, running several sessions in parallel on separate branches
+                    and Git worktrees, with CI and pull-request review. Fall 2026 work includes a Rust 3D engine, a
+                    reinforcement learning playground and a roguelike. I also run a self-hosted agent (Hermes, previously
+                    OpenClaw) for personal automation.
                 </p>
             </div>
             <div class="timeline-item">
@@ -730,31 +731,70 @@
         </div>
 
         <div class="featured">
-            <h3>🤖 Agentic AI Workflows with OpenClaw</h3>
+            <h3>🤖 Parallel Claude Code Development</h3>
             <p>
-                Building autonomous agent systems that integrate Claude Code with real-world tools — browser automation,
-                code generation, system administration, and multi-agent orchestration. Designing workflows where AI agents
-                can reason, act, and learn across complex multi-step tasks.
+                How I build my side projects: several Claude Code sessions work at once, each on its own branch and Git worktree,
+                and every change lands through a pull request. On Rusty Rogues, project rules set the order pull requests merge in,
+                and CI posts failures back to the pull request so each session sees the real error. I review and merge the work.
             </p>
             <div class="tech-stack">
                 <span class="skill-tag highlight">Claude Code<span class="tip">Anthropic's AI-powered CLI that turns natural language into autonomous coding sessions, running tools and editing files directly.<a href="https://claude.ai/code" target="_blank">claude.ai/code &rarr;</a></span></span>
-                <span class="skill-tag highlight">OpenClaw<span class="tip">Open-source framework for building agentic AI systems that chain reasoning, tool use, and multi-step execution.<a href="https://github.com/anthropics/claude-code" target="_blank">github.com/anthropics &rarr;</a></span></span>
-                <span class="skill-tag highlight">Anthropic API<span class="tip">REST API for accessing Claude models with support for tool use, vision, and extended thinking.<a href="https://docs.anthropic.com" target="_blank">docs.anthropic.com &rarr;</a></span></span>
+                <span class="skill-tag">Git Worktrees<span class="tip">Several checkouts of one repository side by side, so parallel sessions each work on their own branch.<a href="https://git-scm.com/docs/git-worktree" target="_blank">git-scm.com &rarr;</a></span></span>
+                <span class="skill-tag">GitHub Actions<span class="tip">Workflow automation built into GitHub for CI/CD, testing, deployments, and custom repo automations.<a href="https://github.com/features/actions" target="_blank">github.com/features/actions &rarr;</a></span></span>
                 <span class="skill-tag">MCP Servers<span class="tip">Model Context Protocol servers that let AI agents connect to external tools, APIs, and data sources through a standard interface.<a href="https://modelcontextprotocol.io" target="_blank">modelcontextprotocol.io &rarr;</a></span></span>
-                <span class="skill-tag">TypeScript<span class="tip">Typed superset of JavaScript that catches errors at compile time, essential for large-scale frontend and backend projects.<a href="https://typescriptlang.org" target="_blank">typescriptlang.org &rarr;</a></span></span>
-                <span class="skill-tag">Python<span class="tip">Versatile language for AI/ML pipelines, backend services, scripting, and data processing.<a href="https://python.org" target="_blank">python.org &rarr;</a></span></span>
             </div>
         </div>
 
         <div class="cards" style="margin-top: 1.5rem;">
+            <div class="card">
+                <div class="icon">🎮</div>
+                <h3>Lintel Engine</h3>
+                <div class="meta">Oct 2026</div>
+                <p>
+                    A 3D engine in Rust that draws everything in software for a PlayStation-era look. It's the base for a retro shooter called GRIMWIRE. I directed the build with Claude Code and merged each change through a pull request. It runs on the desktop and in the browser through WebAssembly, with automated smoke tests and CI.
+                </p>
+                <div class="skill-tags" style="margin-top: 0.75rem;">
+                    <span class="skill-tag">Rust<span class="tip">Systems language with memory safety enforced at compile time, used here for games and a 3D engine.<a href="https://www.rust-lang.org" target="_blank">rust-lang.org &rarr;</a></span></span>
+                    <span class="skill-tag">WebAssembly<span class="tip">Binary format that lets compiled code such as Rust run in the browser at near-native speed.<a href="https://webassembly.org" target="_blank">webassembly.org &rarr;</a></span></span>
+                    <span class="skill-tag">Claude Code<span class="tip">Anthropic's AI-powered CLI that turns natural language into autonomous coding sessions, running tools and editing files directly.<a href="https://claude.ai/code" target="_blank">claude.ai/code &rarr;</a></span></span>
+                    <span class="skill-tag">GitHub Actions<span class="tip">Workflow automation built into GitHub for CI/CD, testing, deployments, and custom repo automations.<a href="https://github.com/features/actions" target="_blank">github.com/features/actions &rarr;</a></span></span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="icon">🙈</div>
+                <h3>Hide-and-Seek ML Playground</h3>
+                <div class="meta">Oct 2026</div>
+                <p>
+                    A small grid game where a hider and a seeker learn by playing each other. I built it with Claude Code to learn reinforcement learning hands-on. Every trainer is written out in PyTorch with no RL library: PPO with self-play, a genetic algorithm, behavior cloning and DAgger. In one run the seeker went from a 5% to a 100% tag rate.
+                </p>
+                <div class="skill-tags" style="margin-top: 0.75rem;">
+                    <span class="skill-tag">Python<span class="tip">Versatile language for AI/ML pipelines, backend services, scripting, and data processing.<a href="https://python.org" target="_blank">python.org &rarr;</a></span></span>
+                    <span class="skill-tag">PyTorch<span class="tip">Meta's open-source deep learning framework for building and training neural networks with dynamic computation graphs.<a href="https://pytorch.org" target="_blank">pytorch.org &rarr;</a></span></span>
+                    <span class="skill-tag">Reinforcement Learning<span class="tip">Training agents by trial and reward, here with PPO self-play, a genetic algorithm, behavior cloning and DAgger.</span></span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="icon">🗡️</div>
+                <h3>Rusty Rogues</h3>
+                <div class="meta">Oct 2026</div>
+                <p>
+                    A real-time roguelike prototype in Rust. It has a town hub, bounties, and generated dungeons that stay the way you left them. Built with Claude Code over 68 merged pull requests, with CI checking each one.
+                </p>
+                <div class="skill-tags" style="margin-top: 0.75rem;">
+                    <span class="skill-tag">Rust<span class="tip">Systems language with memory safety enforced at compile time, used here for games and a 3D engine.<a href="https://www.rust-lang.org" target="_blank">rust-lang.org &rarr;</a></span></span>
+                    <span class="skill-tag">macroquad<span class="tip">Small cross-platform Rust game library for 2D and simple 3D games.<a href="https://macroquad.rs" target="_blank">macroquad.rs &rarr;</a></span></span>
+                    <span class="skill-tag">Procedural Generation<span class="tip">Building levels from rules and random seeds instead of by hand.</span></span>
+                    <span class="skill-tag">GitHub Actions<span class="tip">Workflow automation built into GitHub for CI/CD, testing, deployments, and custom repo automations.<a href="https://github.com/features/actions" target="_blank">github.com/features/actions &rarr;</a></span></span>
+                </div>
+            </div>
             <div class="card">
                 <div class="icon">🧠</div>
                 <h3>LLaMA 3.2 Fine-Tune Training</h3>
                 <div class="meta">Nov 2024</div>
                 <p>
                     End-to-end fine-tune of LLaMA 3.2 to solve classic text adventure games.
-                    Normalized and datasetted legacy gameplay transcripts, producing an AI capable
-                    of gameplay and puzzle solving in text adventure environments.
+                    Cleaned and structured legacy gameplay transcripts into a training dataset, producing a
+                    model that can play and solve puzzles in text adventure games.
                 </p>
                 <div class="skill-tags" style="margin-top: 0.75rem;">
                     <span class="skill-tag">PyTorch<span class="tip">Meta's open-source deep learning framework for building and training neural networks with dynamic computation graphs.<a href="https://pytorch.org" target="_blank">pytorch.org &rarr;</a></span></span>
@@ -783,7 +823,7 @@
                 <div class="meta">Cheaper Geek</div>
                 <p>
                     Led core rewrites of legacy projects that businesses depended on,
-                    bringing them into modern efficiency with updated stacks and architecture.
+                    moving them to updated stacks and architecture.
                 </p>
                 <div class="skill-tags" style="margin-top: 0.75rem;">
                     <span class="skill-tag">React<span class="tip">Component-based UI library with hooks, state management, and a massive ecosystem for building interactive frontends.<a href="https://react.dev" target="_blank">react.dev &rarr;</a></span></span>
@@ -857,7 +897,7 @@
         <div class="card" style="max-width: 900px;">
             <h3>B.S. in Computer Science</h3>
             <div class="meta">University of South Florida — Tampa, FL · 2013 – 2017</div>
-            <p><strong style="color: var(--accent-secondary);">Summa Cum Laude</strong> — GPA 3.91</p>
+            <p><strong style="color: var(--accent-secondary);">Summa Cum Laude</strong> — GPA 3.97</p>
 
             <div style="margin-top: 1rem;">
                 <h4 style="font-size: 0.85rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Core CS Coursework</h4>
