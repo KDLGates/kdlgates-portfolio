@@ -28,10 +28,11 @@ There are no tests, linters, or CI pipelines.
 
 ## Design System
 
-`DESIGN.md` is the source of truth: tokens, type scale, color rules, the side rail layout and components. In short:
+`DESIGN.md` is the source of truth (a copy is saved in Claude as the Design System "kdlgates.com design system"): tokens, type scale, color rules, the side rail layout and components. In short:
 
 - **Fonts**: Hanken Grotesk (everything), Spline Sans Mono (dates, tags, meta)
-- **Colors**: warm dark ground `#1F1C1A`, surface `#2A2623`, coral `#F08A6C` leads, sea green `#5FB49C` for links and meta, dark cyan `#1F5F66` for tags
+- **Colors**: deep teal ground `#12262A`, surface `#18323A`, dark teal `#1A7C77` for the primary button, brighter teal `#5CC2B8` for the title, monogram, status dot and marks, `#7FCFC6` for links
+- **Rail**: sticky only when the window is at least 760px tall, so it never gets its own scrollbar
 - **No** gradients, glows, emoji or fade-in animations
 
 `resume.html` includes a full `@media print` block that overrides to white background with dark text for clean PDF output. The `@page` rule is set to letter size with zero margins.

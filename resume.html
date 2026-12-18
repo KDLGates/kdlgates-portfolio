@@ -9,15 +9,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg: #1F1C1A;
-            --bg-card: #2A2623;
-            --accent: #F08A6C;
-            --accent-hover: #F5A68E;
-            --accent-secondary: #5FB49C;
-            --text: #EFE9E3;
-            --text-muted: #ADA49B;
-            --text-body: #D4CCC4;
-            --border: #3D3732;
+            --bg: #12262A;
+            --bg-card: #18323A;
+            --accent: #5CC2B8;
+            --accent-hover: #A6E0D9;
+            --accent-fill: #1A7C77;
+            --accent-fill-hover: #16706B;
+            --on-accent: #F3FAF9;
+            --accent-secondary: #7FCFC6;
+            --text: #E6F0EF;
+            --text-muted: #8FA8A8;
+            --text-body: #C3D3D2;
+            --border: #28474E;
             --font-sans: 'Hanken Grotesk', system-ui, sans-serif;
             --font-mono: 'Spline Sans Mono', ui-monospace, monospace;
         }
@@ -50,7 +53,7 @@
         }
 
         nav .logo {
-            width: 40px; height: 40px;
+            width: 40px; height: 40px; box-sizing: border-box;
             display: inline-flex; align-items: center; justify-content: center;
             border: 2px solid var(--accent); border-radius: 6px;
             font-weight: 700; font-size: 0.95rem; letter-spacing: -0.02em;
@@ -86,8 +89,8 @@
         .pdf-btn, nav .actions .pdf-btn {
             display: inline-flex; align-items: center;
             min-height: 44px; padding: 0 20px;
-            background: var(--accent);
-            color: var(--bg);
+            background: var(--accent-fill);
+            color: var(--on-accent);
             text-decoration: none;
             border-radius: 6px;
             font-size: 15px;
@@ -95,7 +98,7 @@
             transition: background 150ms;
         }
 
-        .pdf-btn:hover, nav .actions .pdf-btn:hover { background: var(--accent-hover); color: var(--bg); }
+        .pdf-btn:hover, nav .actions .pdf-btn:hover { background: var(--accent-fill-hover); color: var(--on-accent); }
 
         .resume {
             max-width: 820px;
