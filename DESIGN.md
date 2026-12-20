@@ -113,4 +113,4 @@ Fonts load from Google Fonts:
 
 ## Print
 
-`resume.html` prints on white with dark gray text, and `Kristopher_Gates_Resume.pdf` is built from that print stylesheet. The deep teal theme applies on screen only.
+`resume.html` prints on white, and `Kristopher_Gates_Resume.pdf` is built from that print stylesheet with WeasyPrint. Print uses the same fonts with deep teal ink: `#12262A` for the name and headings, `--teal` (`#1A7C77`) for the title, section titles, company names and bullets, and `#2E4448` for body text, with `#C9DCDA` rules. The dark background is for screens only.
