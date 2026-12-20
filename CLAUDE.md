@@ -10,7 +10,7 @@ Personal portfolio and resume site for Kristopher Gates, hosted on GitHub Pages 
 
 This is a **zero-build static site** — no bundler, no framework, no package manager. The entire site is plain HTML + inline CSS.
 
-- `index.html` — Main portfolio page: a side rail (name, title, status, nav) beside projects, experience, skills, education and contact
+- `index.html` — Main portfolio page: a side rail (name, title, status, nav) beside experience, projects, skills, education and contact
 - `DESIGN.md` — The design system: tokens, type, color, layout and component rules
 - `resume.html` — Single-page resume with print-optimized `@media print` stylesheet and PDF download link
 - `Kristopher_Gates_Resume.pdf` — Downloadable resume PDF

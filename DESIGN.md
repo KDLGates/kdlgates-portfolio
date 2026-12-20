@@ -79,7 +79,7 @@ Fonts load from Google Fonts:
 
 - On screens wider than 900px, a `--rail-width` (360px) column on the left uses `--surface` with a 1px `--line` right border. Top to bottom it holds: the KG monogram, the name, "Systems Architect", the one-line bio, the status line, the vertical nav, the two buttons, then GitHub and LinkedIn in mono.
 - **The rail never gets its own scrollbar.** It's sticky (`top: 0; height: 100vh`) only when the window is at least 901px wide and 760px tall. In a shorter window it scrolls with the page. Keep the rail's content under about 740px tall so the sticky case still fits.
-- The right column holds the sections in this order: What I've Built, Experience, Skills, Education, Contact. Padding is 64px at the top and sides, with a 1000px maximum width.
+- The right column holds the sections in this order: Experience, What I've Built, Skills, Education, Contact. Padding is 64px at the top and sides, with a 1000px maximum width.
 - Below 900px the rail becomes a normal top block, the nav goes into a row, and grids drop to one column.
 
 ## Components
